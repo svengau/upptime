@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 213,
-    "timeDay": 260,
-    "timeWeek": 272,
-    "timeMonth": 238,
+    "timeDay": 0,
+    "timeWeek": 249,
+    "timeMonth": 240,
     "timeYear": 214,
     "dailyMinutesDown": {}
   },
@@ -22,21 +22,22 @@
     "url": "https://app.mes-soins-infirmiers.com",
     "icon": "https://icons.duckduckgo.com/ip3/app.mes-soins-infirmiers.com.ico",
     "slug": "app-mes-soins-infirmiers-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.77%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 273,
-    "timeDay": 240,
-    "timeWeek": 293,
+    "timeDay": 211,
+    "timeWeek": 282,
     "timeMonth": 282,
     "timeYear": 259,
     "dailyMinutesDown": {
       "2026-04-10": 24,
       "2026-04-20": 25,
-      "2026-05-10": 97
+      "2026-05-10": 97,
+      "2026-12-29": 1
     }
   },
   {
@@ -44,19 +45,20 @@
     "url": "https://www.internationalschoolist.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.internationalschoolist.com.ico",
     "slug": "internationalschoolist-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.78%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 273,
-    "timeDay": 548,
-    "timeWeek": 437,
-    "timeMonth": 357,
-    "timeYear": 259,
+    "timeDay": 293,
+    "timeWeek": 385,
+    "timeMonth": 355,
+    "timeYear": 260,
     "dailyMinutesDown": {
-      "2026-05-10": 96
+      "2026-05-10": 96,
+      "2026-12-29": 0
     }
   },
   {
@@ -64,22 +66,23 @@
     "url": "https://www.fullstackrocket.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.fullstackrocket.com.ico",
     "slug": "fullstackrocket-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.91%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 465,
-    "timeDay": 637,
-    "timeWeek": 584,
-    "timeMonth": 546,
+    "time": 464,
+    "timeDay": 225,
+    "timeWeek": 579,
+    "timeMonth": 534,
     "timeYear": 465,
     "dailyMinutesDown": {
       "2026-02-02": 15,
       "2026-02-03": 24,
       "2026-05-10": 96,
-      "2026-05-19": 29
+      "2026-05-19": 29,
+      "2026-12-29": 0
     }
   }
 ]
